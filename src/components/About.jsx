@@ -1,6 +1,6 @@
 function About() {
   const bio =
-    "Halo! Saya mahasiswa sistem informasi yang memiliki minat pada bidang jaringan. Saya suka mempelajari bagaimana jaringan interner berjalan dan saling terhubung, cara kerja protokol jaringan, pengelolaan alamat IP hingga dasar keaamanan jaringan. Saya terus mengasah keterampilan melalui praktik konfigurasi jaringan serta siap berkembang dan berkontribusi dalam tim network engineering.";
+    "Halo! Saya mahasiswa Sistem Informasi yang memiliki minat pada bidang jaringan. Saya suka mempelajari bagaimana jaringan interner berjalan dan saling terhubung, cara kerja protokol jaringan, pengelolaan alamat IP hingga dasar keaamanan jaringan. Saya terus mengasah keterampilan melalui praktik konfigurasi jaringan serta siap berkembang dan berkontribusi dalam tim network engineering.";
 
   const skills = [
     "Troubleshooting",
